@@ -28,18 +28,6 @@
  ],
  "channels": [
   {
-   "id": 59,
-   "name": "Fuji TV 🟢",
-   "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/fuji-tv.png",
-   "stream_url": "https://fujitv4.mov3.co/hls/fujitv.m3u8",
-   "stream_type": "hls",
-   "category_id": 1,
-   "country": "Japan",
-   "description": "Fuji Television, the Tokyo flagship of the FNN/FNS network. Home of trend-setting Monday 9pm 'Getsuku' dramas, big variety shows and the morning news programme Mezamashi TV.\n\nフジテレビ。FNN・FNS系列のキー局。「月9」ドラマや人気バラエティ、朝の情報番組「めざましテレビ」でおなじみの東京の民放局。",
-   "live": true,
-   "featured": false
-  },
-  {
    "id": 60,
    "name": "GSTV 🟢",
    "logo": "https://placehold.co/400x400/b8860b/ffffff/png?text=GSTV",
@@ -48,18 +36,6 @@
    "category_id": 3,
    "country": "Japan",
    "description": "GSTV, a free-to-air satellite shopping channel devoted to jewellery, gemstones and gold, with live presenters showing pieces up close around the clock.\n\nGSTV。ジュエリー・宝石・ゴールドを専門に扱うBS無料のショッピングチャンネル。司会者が商品を間近で紹介する生放送を一日中お届け。",
-   "live": true,
-   "featured": false
-  },
-  {
-   "id": 61,
-   "name": "Nippon TV 🟢",
-   "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/ntv.png",
-   "stream_url": "https://ntv5.mov3.co/hls/ntv.m3u8",
-   "stream_type": "hls",
-   "category_id": 1,
-   "country": "Japan",
-   "description": "Nippon TV, Japan's first commercial broadcaster and head of the NNN network. A full schedule of variety, drama, anime, news and live sport from Tokyo.\n\n日本テレビ。日本初の民放テレビ局でNNN系列のキー局。バラエティ、ドラマ、アニメ、ニュース、スポーツ中継まで東京から幅広く放送。",
    "live": true,
    "featured": false
   },

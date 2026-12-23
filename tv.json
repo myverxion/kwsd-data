@@ -19,9 +19,146 @@
    "id": 4,
    "name": "CS",
    "image": "https://placehold.co/400x400/6a1b9a/ffffff/png?text=CS"
+  },
+  {
+   "id": 5,
+   "name": "Regional",
+   "image": "https://placehold.co/400x400/00897b/ffffff/png?text=Regional"
   }
  ],
  "channels": [
+  {
+   "id": 59,
+   "name": "Fuji TV 🟢",
+   "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/fuji-tv.png",
+   "stream_url": "https://fujitv4.mov3.co/hls/fujitv.m3u8",
+   "stream_type": "hls",
+   "category_id": 1,
+   "country": "Japan",
+   "description": "Fuji Television, the Tokyo flagship of the FNN/FNS network. Home of trend-setting Monday 9pm 'Getsuku' dramas, big variety shows and the morning news programme Mezamashi TV.\n\nフジテレビ。FNN・FNS系列のキー局。「月9」ドラマや人気バラエティ、朝の情報番組「めざましテレビ」でおなじみの東京の民放局。",
+   "live": true,
+   "featured": false
+  },
+  {
+   "id": 60,
+   "name": "GSTV 🟢",
+   "logo": "https://placehold.co/400x400/b8860b/ffffff/png?text=GSTV",
+   "stream_url": "https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)",
+   "stream_type": "hls",
+   "category_id": 3,
+   "country": "Japan",
+   "description": "GSTV, a free-to-air satellite shopping channel devoted to jewellery, gemstones and gold, with live presenters showing pieces up close around the clock.\n\nGSTV。ジュエリー・宝石・ゴールドを専門に扱うBS無料のショッピングチャンネル。司会者が商品を間近で紹介する生放送を一日中お届け。",
+   "live": true,
+   "featured": false
+  },
+  {
+   "id": 61,
+   "name": "Nippon TV 🟢",
+   "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/ntv.png",
+   "stream_url": "https://ntv5.mov3.co/hls/ntv.m3u8",
+   "stream_type": "hls",
+   "category_id": 1,
+   "country": "Japan",
+   "description": "Nippon TV, Japan's first commercial broadcaster and head of the NNN network. A full schedule of variety, drama, anime, news and live sport from Tokyo.\n\n日本テレビ。日本初の民放テレビ局でNNN系列のキー局。バラエティ、ドラマ、アニメ、ニュース、スポーツ中継まで東京から幅広く放送。",
+   "live": true,
+   "featured": false
+  },
+  {
+   "id": 62,
+   "name": "QVC 🟢",
+   "logo": "https://placehold.co/400x400/2e7d32/ffffff/png?text=QVC",
+   "stream_url": "https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8",
+   "stream_type": "hls",
+   "category_id": 3,
+   "country": "Japan",
+   "description": "QVC Japan, a 24-hour live shopping channel covering fashion, beauty, kitchen and home goods, broadcast in full HD.\n\nQVCジャパン。ファッション、美容、キッチン用品、生活雑貨などを紹介する24時間生放送のショッピングチャンネル（フルHD）。",
+   "live": true,
+   "featured": false
+  },
+  {
+   "id": 63,
+   "name": "Sakuranbo TV 🟢",
+   "logo": "https://placehold.co/400x400/d81b60/ffffff/png?text=SAY",
+   "stream_url": "https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8",
+   "stream_type": "hls",
+   "category_id": 5,
+   "country": "Japan",
+   "description": "Sakuranbo TV (SAY), Yamagata Prefecture's FNN/FNS affiliate. Local news, weather and community programmes from the Tohoku region alongside Fuji TV network shows.\n\nさくらんぼテレビ（SAY）。山形県のFNN・FNS系列局。地元のニュースや天気、東北の地域番組とフジテレビ系列の番組を放送。",
+   "live": true,
+   "featured": false
+  },
+  {
+   "id": 64,
+   "name": "Shop Channel 🟢",
+   "logo": "https://placehold.co/400x400/ef6c00/ffffff/png?text=Shop",
+   "stream_url": "https://stream3.shopch.jp/HLS/master.m3u8",
+   "stream_type": "hls",
+   "category_id": 3,
+   "country": "Japan",
+   "description": "Shop Channel, Japan's largest TV shopping network, presenting fashion, cosmetics, food and home products live around the clock.\n\nショップチャンネル。日本最大級のテレビショッピング専門チャンネル。ファッション、コスメ、食品、生活用品を24時間生放送で紹介。",
+   "live": true,
+   "featured": false
+  },
+  {
+   "id": 65,
+   "name": "TV Asahi 🟢",
+   "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/tv-asahi.png",
+   "stream_url": "https://tvasahi.mov3.co/hls/tvasahi.m3u8",
+   "stream_type": "hls",
+   "category_id": 1,
+   "country": "Japan",
+   "description": "TV Asahi, the Tokyo key station of the ANN network. Known for long-running detective dramas, anime such as Doraemon and Crayon Shin-chan, and the news show Hodo Station.\n\nテレビ朝日。ANN系列のキー局。刑事ドラマ、「ドラえもん」「クレヨンしんちゃん」などのアニメ、「報道ステーション」で知られる東京の民放局。",
+   "live": true,
+   "featured": false
+  },
+  {
+   "id": 66,
+   "name": "TV Tokyo 🟢",
+   "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/tv-tokyo.png",
+   "stream_url": "https://tvtokyo.mov3.co/hls/tvtokyo.m3u8",
+   "stream_type": "hls",
+   "category_id": 1,
+   "country": "Japan",
+   "description": "TV Tokyo, the TXN network flagship, famous for anime, quirky travel and food shows, and in-depth business news.\n\nテレビ東京。TXN系列のキー局。アニメ、ユニークな旅・グルメ番組、経済ニュースに強い東京の民放局。",
+   "live": true,
+   "featured": false
+  },
+  {
+   "id": 67,
+   "name": "TV-U Yamagata 🟢",
+   "logo": "https://placehold.co/400x400/1565c0/ffffff/png?text=TUY",
+   "stream_url": "https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8",
+   "stream_type": "hls",
+   "category_id": 5,
+   "country": "Japan",
+   "description": "TV-U Yamagata (TUY), the JNN affiliate for Yamagata Prefecture, carrying regional news and local programmes alongside TBS network shows.\n\nテレビユー山形（TUY）。山形県のJNN系列局。地域のニュースや自社制作番組とTBS系列の番組を放送。",
+   "live": true,
+   "featured": false
+  },
+  {
+   "id": 68,
+   "name": "Weathernews 🟢",
+   "logo": "https://placehold.co/400x400/0277bd/ffffff/png?text=WNI",
+   "stream_url": "https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8",
+   "stream_type": "hls",
+   "category_id": 4,
+   "country": "Japan",
+   "description": "Weathernews LiVE, a 24-hour live weather broadcast with forecasts, rain radar, typhoon and earthquake updates for all of Japan.\n\nウェザーニュースLiVE。全国の天気予報、雨雲レーダー、台風・地震情報を24時間生放送でお届けする気象専門チャンネル。",
+   "live": true,
+   "featured": false
+  },
+  {
+   "id": 69,
+   "name": "YTS Yamagata TV 🟢",
+   "logo": "https://placehold.co/400x400/6a1b9a/ffffff/png?text=YTS",
+   "stream_url": "https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8",
+   "stream_type": "hls",
+   "category_id": 5,
+   "country": "Japan",
+   "description": "YTS Yamagata Television, the ANN affiliate for Yamagata Prefecture, with local news, sport and lifestyle programmes plus TV Asahi network shows.\n\n山形テレビ（YTS）。山形県のANN系列局。地元のニュース、スポーツ、情報番組とテレビ朝日系列の番組を放送。",
+   "live": true,
+   "featured": false
+  },
   {
    "id": 1,
    "name": "NTV HD",
